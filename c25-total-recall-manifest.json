@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/ci",
+  "stack": [
+    ".md(4)",
+    ".json(3)",
+    ".yml(3)",
+    ".html(3)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 ci | Constellation-25",
+  "file_count": 17,
+  "gh_pages_url": "https://faceprintpay.github.io/ci/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/INCIDENT_REPORT.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085002/05_project_dependencies_configuration.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085003/05_project_dependencies_configuration.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085004/05_project_dependencies_configuration.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085005/05_project_dependencies_configuration.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085008/05_project_dependencies_configuration.md",
+    "recovered://ALL-FILES/internal_storage/AiMetaverse/plan_aimeta001/artifacts/chat_20260829_085010/05_project_dependencies_configuration.md",
+    "recovered://ALL-FILES/termux_home/c25-builds/faceprintpay/current/artifacts/chat_20251211_230247/05_project_dependencies_configuration.md",
+    "recovered://ALL-FILES/termux_home/c25-builds/mybuyo-foodlion/current/artifacts/chat_20251211_230247/05_project_dependencies_configuration.md",
+    "recovered://ALL-FILES/termux_home/c25-monorepo/apps/faceprintpay/artifacts/chat_20251211_230247/05_project_dependencies_configuration.md"
+  ],
+  "synced_at": "2026-12-21T21:22:57.747267"
+}
